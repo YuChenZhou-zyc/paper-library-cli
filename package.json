@@ -1,0 +1,19 @@
+{
+  "name": "paper-library-cli",
+  "version": "1.0.0",
+  "description": "本地论文库命令行：列库、读论文全文、读写精读/研读笔记、arXiv 下载、调研知识库与 Git 同步。供豆包『论文库』插件调用。",
+  "type": "module",
+  "bin": {
+    "paper-library": "bin/paper-library.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "private": false
+}
